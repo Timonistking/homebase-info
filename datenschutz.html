@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Datenschutz – Homebase</title>
+<style>
+  body { margin: 0; background: #EFE6D8; color: #3A2E25; font: 17px/1.6 system-ui, "Segoe UI", sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 56px 24px 80px; }
+  h1 { font-size: 34px; line-height: 1.15; margin: 0 0 8px; letter-spacing: -0.02em; }
+  h2 { font-size: 20px; margin: 36px 0 8px; }
+  .lead { color: #74604F; margin: 0 0 24px; }
+  ul { padding-left: 22px; }
+  li { margin: 4px 0; }
+  a { color: #9E5217; }
+  footer { margin-top: 48px; font-size: 14px; color: #74604F; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Datenschutzerklärung</h1>
+  <p class="lead">Homebase, private Desktop-App für Windows. Stand: 18. Dezember 2026</p>
+
+  <h2>Kurz gesagt</h2>
+  <p>Homebase hat keinen eigenen Server. Die App läuft nur auf dem PC, auf dem sie installiert ist, und speichert alles dort. Es werden keine Daten an die Entwickler geschickt, es gibt kein Tracking, keine Werbung und keine Weitergabe an Dritte.</p>
+
+  <h2>Welche Daten Homebase verarbeitet</h2>
+  <ul>
+    <li><strong>Google Kalender:</strong> Nach der Anmeldung mit dem eigenen Google-Konto liest Homebase die Liste der Kalender und die Termine, um sie anzuzeigen. Neue Termine legt die App nur an, wenn man das selbst in der App auslöst.</li>
+    <li><strong>Einstellungen und Aufgaben:</strong> Name, Ort, Interessen und die Aufgabenliste gibt man selbst ein. Sie werden nur auf dem eigenen PC gespeichert.</li>
+    <li><strong>Anmeldung:</strong> Der Google-Anmeldeschlüssel wird verschlüsselt (Windows-Datenschutz-API) auf dem eigenen PC gespeichert. Das Google-Passwort sieht die App nie, die Anmeldung läuft direkt bei Google im Browser.</li>
+  </ul>
+
+  <h2>Mit welchen Diensten die App direkt spricht</h2>
+  <p>Diese Abfragen gehen direkt vom eigenen PC an den jeweiligen Dienst, nicht über einen Server von Homebase:</p>
+  <ul>
+    <li><strong>Google Calendar API</strong> für Kalender und Termine.</li>
+    <li><strong>Open-Meteo</strong> für das Wetter. Dabei wird der gewählte Ort (Koordinaten) übertragen.</li>
+    <li><strong>Google News</strong> für Nachrichten. Dabei werden die gewählten Interessen als Suchbegriffe übertragen.</li>
+  </ul>
+
+  <h2>Google-API-Daten</h2>
+  <p>Die Nutzung und Übertragung von Informationen, die Homebase über Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Kalenderdaten werden nur zur Anzeige in der App verwendet, nicht gespeichert außerhalb des eigenen PCs, nicht weitergegeben und nicht für Werbung genutzt.</p>
+
+  <h2>Daten löschen und Zugriff entziehen</h2>
+  <ul>
+    <li>In Homebase unter <em>Einstellungen</em> auf <em>Trennen</em> klicken. Das widerruft den Google-Zugriff und löscht den Anmeldeschlüssel.</li>
+    <li>Den Zugriff kann man jederzeit auch im Google-Konto entziehen: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
+    <li>Alle übrigen Daten verschwinden, wenn man die App deinstalliert und den Ordner <code>%APPDATA%\Homebase</code> löscht.</li>
+  </ul>
+
+  <h2>Diese Webseite</h2>
+  <p>Diese Seite setzt keine Cookies und lädt keine fremden Inhalte. Sie wird von GitHub Pages bereitgestellt. GitHub kann dabei technisch bedingt Zugriffsdaten wie die IP-Adresse protokollieren, siehe die <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement">Datenschutzerklärung von GitHub</a>.</p>
+
+  <h2>Kontakt</h2>
+  <p>Homebase ist ein privates, nicht-kommerzielles Projekt. Fragen über <a href="https://github.com/Timonistking">github.com/Timonistking</a>.</p>
+
+  <footer><a href="index.html">Zur Startseite</a></footer>
+</main>
+</body>
+</html>
