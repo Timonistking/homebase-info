@@ -20,34 +20,48 @@
 <body>
 <main>
   <h1>Datenschutzerklärung</h1>
-  <p class="lead">Homebase, private Desktop-App für Windows. Stand: 18. Dezember 2026</p>
+  <p class="lead">Homebase, private App für Windows und fürs Handy. Stand: 26. Dezember 2026</p>
 
   <h2>Kurz gesagt</h2>
-  <p>Homebase hat keinen eigenen Server. Die App läuft nur auf dem PC, auf dem sie installiert ist, und speichert alles dort. Es werden keine Daten an die Entwickler geschickt, es gibt kein Tracking, keine Werbung und keine Weitergabe an Dritte.</p>
+  <p>Termine, Aufgaben und Einstellungen liegen nur auf dem eigenen Gerät und, was die Termine angeht, im eigenen Google-Konto. Die Windows-App braucht keinen Server. Die Handy-Version nutzt einen kleinen Server für die Anmeldung und die Nachrichten. Er speichert keine Termine und keine Aufgaben. Es gibt kein Tracking, keine Werbung und keinen Verkauf von Daten.</p>
+
+  <h2>Wer Homebase nutzen kann</h2>
+  <p>Homebase ist privat. In der Handy-Version können sich nur einzeln freigegebene Google-Konten anmelden. Dafür ist die Liste der freigegebenen E-Mail-Adressen beim Server-Anbieter Cloudflare als verschlüsselte Einstellung hinterlegt. Alle anderen Konten werden abgewiesen, und von ihnen wird nichts gespeichert.</p>
 
   <h2>Welche Daten Homebase verarbeitet</h2>
   <ul>
     <li><strong>Google Kalender:</strong> Nach der Anmeldung mit dem eigenen Google-Konto liest Homebase die Liste der Kalender und die Termine, um sie anzuzeigen. Neue Termine legt die App nur an, wenn man das selbst in der App auslöst.</li>
-    <li><strong>Einstellungen und Aufgaben:</strong> Name, Ort, Interessen und die Aufgabenliste gibt man selbst ein. Sie werden nur auf dem eigenen PC gespeichert.</li>
-    <li><strong>Anmeldung:</strong> Der Google-Anmeldeschlüssel wird verschlüsselt (Windows-Datenschutz-API) auf dem eigenen PC gespeichert. Das Google-Passwort sieht die App nie, die Anmeldung läuft direkt bei Google im Browser.</li>
+    <li><strong>Einstellungen und Aufgaben:</strong> Name, Ort, Interessen und die Aufgabenliste gibt man selbst ein. Den Vornamen kann Homebase aus dem Google-Konto übernehmen. Alles wird nur auf dem eigenen Gerät gespeichert.</li>
+    <li><strong>Letzter Stand:</strong> Damit die Handy-Version auch ohne Internet startet, bleiben die zuletzt geladenen Termine, das Wetter und die Nachrichten auf dem Handy gespeichert.</li>
+    <li><strong>Anmeldung unter Windows:</strong> Der Google-Anmeldeschlüssel wird verschlüsselt (Windows-Datenschutz-API) auf dem eigenen PC gespeichert.</li>
+    <li><strong>Anmeldung auf dem Handy:</strong> Der Google-Anmeldeschlüssel, die E-Mail-Adresse und der Vorname liegen verschlüsselt in einem Cookie auf dem Handy. Während man sich anmeldet, kommt für höchstens zehn Minuten ein zweites Cookie dazu, das die Anmeldung absichert. Beide sind technisch nötig und dienen keinem anderen Zweck.</li>
   </ul>
+  <p>Das Google-Passwort sieht Homebase nie. Die Anmeldung läuft direkt bei Google.</p>
+
+  <h2>Der Server der Handy-Version</h2>
+  <p>Die Handy-Version wird von <a href="https://www.cloudflare.com/de-de/privacypolicy/">Cloudflare</a> bereitgestellt. Über diesen Server laufen:</p>
+  <ul>
+    <li><strong>die Anmeldung:</strong> Der Server tauscht den Anmeldeschlüssel bei Google gegen einen kurzzeitig gültigen Zugang und gibt ihn ans Handy zurück. Er speichert den Schlüssel nicht.</li>
+    <li><strong>die Nachrichten:</strong> Die gewählten Interessen werden als Suchbegriffe an Google News weitergereicht. Der Server speichert sie nicht.</li>
+  </ul>
+  <p>Aufruf-Protokolle sind für Homebase ausgeschaltet. Cloudflare verarbeitet beim Aufruf technisch bedingt Zugriffsdaten wie die IP-Adresse, zum Beispiel um Angriffe abzuwehren. Das kann auch außerhalb der EU passieren.</p>
 
   <h2>Mit welchen Diensten die App direkt spricht</h2>
-  <p>Diese Abfragen gehen direkt vom eigenen PC an den jeweiligen Dienst, nicht über einen Server von Homebase:</p>
+  <p>Diese Abfragen gehen direkt vom eigenen Gerät an den jeweiligen Dienst:</p>
   <ul>
     <li><strong>Google Calendar API</strong> für Kalender und Termine.</li>
     <li><strong>Open-Meteo</strong> für das Wetter. Dabei wird der gewählte Ort (Koordinaten) übertragen.</li>
-    <li><strong>Google News</strong> für Nachrichten. Dabei werden die gewählten Interessen als Suchbegriffe übertragen.</li>
+    <li><strong>Google News</strong> für Nachrichten, nur in der Windows-App. Dabei werden die gewählten Interessen als Suchbegriffe übertragen.</li>
   </ul>
 
   <h2>Google-API-Daten</h2>
-  <p>Die Nutzung und Übertragung von Informationen, die Homebase über Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Kalenderdaten werden nur zur Anzeige in der App verwendet, nicht gespeichert außerhalb des eigenen PCs, nicht weitergegeben und nicht für Werbung genutzt.</p>
+  <p>Die Nutzung und Übertragung von Informationen, die Homebase über Google-APIs erhält, entspricht der <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, einschließlich der Anforderungen zur eingeschränkten Nutzung (Limited Use). Kalenderdaten werden nur zur Anzeige in der App verwendet, nur auf dem eigenen Gerät gespeichert, nicht weitergegeben und nicht für Werbung genutzt.</p>
 
   <h2>Daten löschen und Zugriff entziehen</h2>
   <ul>
-    <li>In Homebase unter <em>Einstellungen</em> auf <em>Trennen</em> klicken. Das widerruft den Google-Zugriff und löscht den Anmeldeschlüssel.</li>
-    <li>Den Zugriff kann man jederzeit auch im Google-Konto entziehen: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
-    <li>Alle übrigen Daten verschwinden, wenn man die App deinstalliert und den Ordner <code>%APPDATA%\Homebase</code> löscht.</li>
+    <li><strong>Windows:</strong> In Homebase unter <em>Einstellungen</em> auf <em>Abmelden</em> klicken. Das widerruft den Google-Zugriff und löscht den Anmeldeschlüssel. Alle übrigen Daten verschwinden, wenn man die App deinstalliert und den Ordner <code>%APPDATA%\Homebase</code> löscht.</li>
+    <li><strong>Handy:</strong> In den <em>Einstellungen</em> auf <em>Abmelden</em> tippen. Das löscht das Cookie und die gespeicherten Termine auf diesem Gerät. Die übrigen Daten verschwinden, wenn man Homebase vom Home-Bildschirm und die Websitedaten im Browser löscht.</li>
+    <li><strong>Google:</strong> Den Zugriff für alle Geräte kann man jederzeit im Google-Konto entziehen: <a href="https://myaccount.google.com/permissions">myaccount.google.com/permissions</a>.</li>
   </ul>
 
   <h2>Diese Webseite</h2>
